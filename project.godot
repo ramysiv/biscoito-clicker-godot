@@ -1,0 +1,31 @@
+; Projeto Godot 4.2+ — Biscoito Clicker.
+; Protótipo incremental. Sem plugins e sem assets externos.
+
+config_version=5
+
+[application]
+
+config/name="Biscoito Clicker"
+config/description="Protótipo de jogo incremental no estilo Cookie Clicker."
+config/version="0.1.0"
+run/main_scene="res://scenes/principal.tscn"
+config/features=PackedStringArray("4.2", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+EstadoDoJogo="*res://scripts/estado_do_jogo.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/min_width=960
+window/size/min_height=600
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"

@@ -1,0 +1,12 @@
+# Godot 4
+.godot/
+*.translation
+
+# Export
+export.cfg
+export_presets.cfg
+.export/
+
+# SO
+.DS_Store
+Thumbs.db
